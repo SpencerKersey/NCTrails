@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<title>VersaTiles Admin</title>
+	<meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no">
+	<link rel="icon" type="image/png" href="/assets/images/versatiles-logo.png">
+
+	<script src="/assets/lib/maplibre-gl/maplibre-gl.js"></script>
+	<link href="/assets/lib/maplibre-gl/maplibre-gl.css" rel="stylesheet">
+
+	<script src="/assets/lib/style-selector/style-selector.js"></script>
+	<link href="/assets/lib/style-selector/style-selector.css" rel="stylesheet">
+
+	<script src="/assets/lib/maplibre-gl-inspect/maplibre-gl-inspect.js"></script>
+	<link href="/assets/lib/maplibre-gl-inspect/maplibre-gl-inspect.css" rel="stylesheet">
+	<link href="admin.css" rel="stylesheet">
+</head>
+
+<body>
+	<a href="https://versatiles.org" style="position:absolute;bottom:1em;left:1em;z-index:1">
+		<img src="/assets/images/versatiles-logo.png" alt="VersaTiles" width="32">
+	</a>
+	<button id="sidebar-toggle" class="sidebar-toggle-btn" aria-label="Open sidebar">&gt;</button>
+	<div id="sidebar" class="sidebar">
+		<div id="admin-default-panel" class="admin-panel">
+			<h2>Admin Tools</h2>
+			<button id="new-project-btn" class="primary-btn full-width">+ New Project</button>
+			<button id="edit-project-btn" class="secondary-btn full-width" disabled>Edit Project (coming soon)</button>
+			<button id="exit-admin-btn" class="secondary-btn full-width">Exit Admin Mode</button>
+		</div>
+		<div id="project-builder-panel" class="admin-panel hidden">
+			<div class="builder-header">
+				<h2 id="builder-project-name"></h2>
+				<p id="builder-project-meta"></p>
+			</div>
+			<p id="builder-status" class="builder-status"></p>
+			<div id="segment-list" class="segment-list"></div>
+			<button id="builder-done-btn" class="primary-btn full-width">Done</button>
+		</div>
+		<div class="sidebar-actions">
+			<button id="admin-logout-btn" class="sidebar-link">Logout</button>
+		</div>
+	</div>
+	<div id="map" class="maplibregl-compact" style="position:absolute;top:0;bottom:0;width:100%"></div>
+
+	<div id="new-project-modal" class="modal-overlay hidden">
+		<div class="modal wide">
+			<h3>Create New Project</h3>
+			<form id="new-project-form" class="project-form">
+				<label>
+					Project Name
+					<input type="text" name="name" required maxlength="160">
+				</label>
+				<label>
+					Project Type
+					<select name="projectType" required>
+						<option value="greenway">Greenway</option>
+						<option value="multi_use_path">Multi-Use Path</option>
+					</select>
+				</label>
+				<label>
+					Surface
+					<select name="surface" required>
+						<option value="paved">Paved</option>
+						<option value="gravel">Gravel</option>
+						<option value="dirt">Dirt</option>
+						<option value="mixed">Mixed</option>
+					</select>
+				</label>
+				<label>
+					Status
+					<select name="status" required>
+						<option value="planning">Planning</option>
+						<option value="under_construction">Under Construction</option>
+						<option value="completed">Completed</option>
+					</select>
+				</label>
+				<label>
+					Construction Years (20xx-20xx)
+					<input type="text" name="constructionYears" placeholder="2024-2026" pattern="20[0-9]{2}-20[0-9]{2}">
+				</label>
+				<label>
+					Project Information
+					<textarea name="info" rows="5" required></textarea>
+				</label>
+				<div>
+					<label>Reference Links (max 5)</label>
+					<div id="project-links-list" class="links-list"></div>
+					<button id="add-project-link-btn" type="button" class="add-link-btn">+ Add Link</button>
+				</div>
+				<div id="project-form-error" class="modal-note error"></div>
+				<div class="modal-actions">
+					<button type="submit" class="primary">Create Project</button>
+					<button type="button" class="secondary" data-close-modal>Cancel</button>
+				</div>
+			</form>
+		</div>
+	</div>
+
+	<script defer src="admin.js"></script>
+</body>
+
+</html>

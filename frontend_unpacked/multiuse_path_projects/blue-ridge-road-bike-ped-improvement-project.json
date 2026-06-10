@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "blue-ridge-road-bike-ped-improvement-project",
+        "projectId": "blue-ridge-road-bike-ped-improvement-project",
+        "projectName": "Blue Ridge Road Bike-Ped Improvement Project",
+        "name": "Blue Ridge Road Bike-Ped Improvement Project",
+        "surface": "Paved greenway",
+        "notes": "Raleigh DOT project to improve bike/ped access across I-40 along Blue Ridge Road.",
+        "color": "#4de70b",
+        "links": [
+          {
+            "label": "City of Raleigh project page",
+            "href": "https://raleighnc.gov/projects/blue-ridge-road-bike-ped-improvement-project"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-78.70657544705527, 35.80511256241503],
+          [-78.7066435215158, 35.80482271369701],
+          [-78.70690220446754, 35.80486688118938],
+          [-78.70692943425219, 35.80461291777539],
+          [-78.70702473849742, 35.80445280998825],
+          [-78.70730044006467, 35.803006304317165],
+          [-78.70733107357213, 35.802846193291614],
+          [-78.70731745789936, 35.8026122254075],
+          [-78.70743885673485, 35.80173712897695],
+          [-78.70746608651952, 35.80162670585038],
+          [-78.7075824322297, 35.80039672306857]
+        ]
+      }
+    }
+  ]
+}

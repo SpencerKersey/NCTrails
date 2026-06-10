@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "blue-ridge-road-underpass-1",
+        "projectId": "blue-ridge-road-underpass",
+        "projectName": "Blue Ridge Road Underpass",
+        "name": "Blue Ridge Road Underpass",
+        "surface": "Paved greenway",
+        "notes": "Part of the I-440 widening project and Blue Ridge Road underpass project. As part of the project, they are adding a connection from the NC Art Museum to the State Fair, Reedy Creek Trail, and the other side of the railroad tracks.",
+        "color": "#ff5500",
+        "links": [
+          {
+            "label": "NCDOT project page / maps",
+            "href": "https://www.ncdot.gov/projects/i-440-improvements/Pages/2019-pre-construction-open-house-maps.aspx"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-78.70456293396914, 35.79173272289813],
+          [-78.7046721895473, 35.792032675296795],
+          [-78.70481926436302, 35.792346260684624],
+          [-78.70505878620679, 35.79271778959718],
+          [-78.70573112824626, 35.79386645047538],
+          [-78.70742813192956, 35.796555789951086],
+          [-78.70759201529637, 35.79693411584853],
+          [-78.70765084522276, 35.797319256577865],
+          [-78.70738925571844, 35.799945264907024]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "blue-ridge-road-underpass-2",
+        "projectId": "blue-ridge-road-underpass",
+        "projectName": "Blue Ridge Road Underpass",
+        "name": "Blue Ridge Road Underpass",
+        "surface": "Paved greenway",
+        "notes": "Part of the I-440 widening project and Blue Ridge Road underpass project. As part of the project, they are adding a connection from the NC Art Museum to the State Fair, Reedy Creek Trail, and the other side of the railroad tracks.",
+        "color": "#ff5500",
+        "links": [
+          {
+            "label": "NCDOT project page / maps",
+            "href": "https://www.ncdot.gov/projects/i-440-improvements/Pages/2019-pre-construction-open-house-maps.aspx"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-78.70779877639512, 35.798136353551186],
+          [-78.70788183323282, 35.79718199648977],
+          [-78.7078472262166, 35.7968227061553],
+          [-78.70766726973514, 35.79640166072706],
+          [-78.70513033647612, 35.79237519351096],
+          [-78.70499882981613, 35.79207763831819],
+          [-78.70486040175354, 35.79167341061141]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "blue-ridge-road-underpass-3",
+        "projectId": "blue-ridge-road-underpass",
+        "projectName": "Blue Ridge Road Underpass",
+        "name": "Blue Ridge Road Underpass",
+        "surface": "Paved greenway",
+        "notes": "Part of the I-440 widening project and Blue Ridge Road underpass project. As part of the project, they are adding a connection from the NC Art Museum to the State Fair, Reedy Creek Trail, and the other side of the railroad tracks.",
+        "color": "#ff5500",
+        "links": [
+          {
+            "label": "NCDOT project page / maps",
+            "href": "https://www.ncdot.gov/projects/i-440-improvements/Pages/2019-pre-construction-open-house-maps.aspx"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-78.70722346136148, 35.796292468123],
+          [-78.70696044803964, 35.796326151884145],
+          [-78.70654516385108, 35.79624755641581],
+          [-78.70621985790363, 35.79602861148638],
+          [-78.70599145160068, 35.79569738596],
+          [-78.70556924600949, 35.79487212313269],
+          [-78.70396348048244, 35.795293176666306],
+          [-78.70218538025794, 35.795658877725145],
+          [-78.70048271508713, 35.79589466564448],
+          [-78.69940989760109, 35.7960237873036],
+          [-78.69791487452457, 35.796046243223145],
+          [-78.69633935545887, 35.795940588918995],
+          [-78.69514887411964, 35.795822695114964],
+          [-78.6939168643623, 35.79559813500465],
+          [-78.69302400335766, 35.79538480231187],
+          [-78.69273330442144, 35.79541848645873],
+          [-78.69256026934337, 35.79559252099294]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<title>VersaTiles</title>
+	<meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no">
+	<link rel="icon" type="image/png" href="/assets/images/versatiles-logo.png">
+
+	<script src="/assets/lib/maplibre-gl/maplibre-gl.js"></script>
+	<link href="/assets/lib/maplibre-gl/maplibre-gl.css" rel="stylesheet">
+
+	<script src="/assets/lib/style-selector/style-selector.js"></script>
+	<link href="/assets/lib/style-selector/style-selector.css" rel="stylesheet">
+
+		<script src="/assets/lib/maplibre-gl-inspect/maplibre-gl-inspect.js"></script>
+		<link href="/assets/lib/maplibre-gl-inspect/maplibre-gl-inspect.css" rel="stylesheet">
+		<link href="index.css" rel="stylesheet">
+</head>
+
+	<body>
+		<a href="https://versatiles.org" style="position:absolute;bottom:1em;left:1em;z-index:1">
+			<img src="/assets/images/versatiles-logo.png" alt="VersaTiles" width="32">
+		</a>
+	<button id="sidebar-toggle" class="sidebar-toggle-btn" aria-label="Open sidebar">&gt;</button>
+	<div id="sidebar" class="sidebar">
+		<div>
+			<h2>Project Filters</h2>
+		</div>
+		<div class="filter-group">
+			<div class="filter-heading">Project Type</div>
+			<label class="filter-option">
+				<input type="checkbox" data-filter-group="projectTypes" data-filter-key="greenways" checked>
+				Greenways
+			</label>
+			<label class="filter-option">
+				<input type="checkbox" data-filter-group="projectTypes" data-filter-key="multiUsePaths" checked>
+				Multi-Use Paths
+			</label>
+		</div>
+		<div class="filter-group">
+			<div class="filter-heading">Project Status</div>
+			<label class="filter-option">
+				<input type="checkbox" data-filter-group="statuses" data-filter-key="underConstruction" checked>
+				Under Construction
+			</label>
+			<label class="filter-option">
+				<input type="checkbox" data-filter-group="statuses" data-filter-key="planning" checked>
+				Planning
+			</label>
+		</div>
+		<div id="sidebar-actions" class="sidebar-actions"></div>
+	</div>
+	<div id="map" class="maplibregl-compact" style="position:absolute;top:0;bottom:0;width:100%"></div>
+
+		<div id="auth-modal" class="modal-overlay hidden">
+			<div class="modal auth-modal">
+				<h3 id="auth-modal-title">Account Access</h3>
+				<div class="auth-tabs">
+					<button type="button" data-auth-tab="login" class="active">Login</button>
+					<button type="button" data-auth-tab="signup">Sign Up</button>
+				</div>
+				<form id="login-form" class="auth-form" data-mode="login">
+					<label>Email
+						<input type="email" name="email" required autocomplete="email">
+					</label>
+					<label>Password
+						<input type="password" name="password" required minlength="8" autocomplete="current-password">
+					</label>
+					<button type="submit" class="primary">Log In</button>
+				</form>
+				<form id="signup-form" class="auth-form hidden" data-mode="signup">
+					<label>Email
+						<input type="email" name="email" required autocomplete="email">
+					</label>
+					<label>Password
+						<input type="password" name="password" required minlength="8" autocomplete="new-password">
+					</label>
+					<button type="submit" class="primary">Create Account</button>
+				</form>
+				<div id="auth-error" class="modal-note error"></div>
+				<div class="modal-actions">
+					<button type="button" class="secondary" data-close-modal>Close</button>
+				</div>
+			</div>
+		</div>
+
+	<div id="submission-modal" class="modal-overlay hidden">
+		<div class="modal">
+			<h3>Submit Change / Project</h3>
+			<form id="submission-form" class="submission-form">
+				<div>
+					<label for="submission-name">Project Name</label>
+					<input id="submission-name" name="projectName" type="text" required maxlength="120">
+				</div>
+				<div>
+					<label for="submission-description">Explanation (max 400 characters)</label>
+					<textarea id="submission-description" name="description" maxlength="400" required></textarea>
+				</div>
+				<div>
+					<label>Reference Links (max 5)</label>
+					<div id="submission-links" class="links-list"></div>
+					<button id="add-link-field" type="button" class="add-link-btn">+ Add Link</button>
+				</div>
+				<p class="modal-note">Provide construction documents, news coverage, or planning resources.</p>
+				<div class="modal-actions">
+					<button type="submit" class="primary">Submit</button>
+					<button type="button" class="secondary" data-close-modal>Cancel</button>
+				</div>
+				<div id="submission-feedback" class="modal-note"></div>
+			</form>
+		</div>
+	</div>
+
+	<div id="submission-list-modal" class="modal-overlay hidden">
+		<div class="modal">
+			<h3>User Submissions</h3>
+			<div id="submission-list"></div>
+			<div class="modal-actions">
+				<button type="button" class="secondary" data-close-modal>Close</button>
+			</div>
+		</div>
+	</div>
+
+		<div id="edit-project-modal" class="modal-overlay hidden">
+			<div class="modal">
+				<h3>Edit Project</h3>
+				<p>Admin editing tools will appear here.</p>
+				<div class="modal-actions">
+					<button type="button" class="secondary" data-close-modal>Close</button>
+				</div>
+			</div>
+		</div>
+		<script defer src="index.js"></script>
+	</body>
+
+</html>
